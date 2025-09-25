@@ -1,0 +1,188 @@
+*{
+	padding:0;
+	margin:0;
+	box-sizing:bprder-box;
+	line-height:1.5;
+}
+.header{
+	background-color:#fcdb00;
+	padding:60px 0 105px;
+}
+.header .navbar-default{
+	background:none;
+	border:none;
+	box-shadow:none;
+	margin-bottom:60px;
+}
+.header .navbar-default .navbar-right a{
+	color:#010101;
+	font-size:22px;
+	font-weight:bold;
+	padding:10px;
+	margin-left:55px;
+}
+.header .inspire p{
+	color:#555;
+	font-size:16px;
+	font-weight:regular;
+	margin-bottom:40px;
+}
+.header  .header-list li{
+	display:inline-block;
+	margin-right:35px;
+}
+.header .header-list a i{
+	font-size:42px;
+	color:#010101;
+}
+.header .ipad{
+	margin-left:20%;
+}
+
+/* /* .................................................header section ends............................................. */
+
+.features-section{
+	padding:120px 0 75px;
+}
+.features-section .feature-info h3{
+	margin-bottom:85px;
+}
+.thumbnail-info h3{
+	font-size:22px;
+	color:#010101;
+	font-weight:400;
+	text-transform:capitalize;
+	margin-bottom:20px;
+	margin:0 0 15px;
+}
+.features-section .features-thumbnail{
+	margin-bottom:90px;
+	display:table;
+	width:100%;
+	clear:both;
+}
+.thumbnail-info p{
+	font-size:16px;
+	color:#898989;
+	font-weight:400;
+}
+.features-section .features-thumbnail i{
+	font-size:50px;
+	color:#010101;
+}
+
+
+/* ...................................feature ends.......................................... */
+
+.footer{
+	padding:90px 0 135px;
+	background-color:#010101;
+}
+.footer .footer-heading h2{
+	color:#fcdb00;
+}
+.footer .footer-heading h3{
+	color:#898989;
+	margin-bottom:35px;
+}
+.footer .contact-form{
+	margin-bottom:75px;
+}
+.footer .contact-form .submit{
+	background-color:#fcdb00;
+	text-transform:uppercase;
+	color:#010101;
+	font-size:16px;
+	font-weight:bold;
+	transition:all .5s linear;
+}
+.footer .contact-form .submit:hover{
+	color:#fcdb00;
+	background-color:#010101;
+	border:1px solid #fcdb00;
+}
+.footer .social-list li{
+	display:inline-block;
+	margin-right:30px;
+}
+.footer .social-list li i{
+	font-size:42px;
+	color:#fcdb00;
+}
+.footer .form-group{
+	margin-bottom:75px;
+}
+.footer .social-list{
+	margin-bottom:135px;
+}
+.footer .footer-list{
+	margin-bottom:130px;
+}
+.footer .footer-list li,
+.footer .footer-list li a{
+	color:#fff;
+	font-size:16px;
+	text-transform:capitalize;
+}
+
+/* .................................footer ends........................................ */
+
+
+@media all and (max-width:768px){
+	.header {
+		padding:50px 0;
+	}
+	.header .navbar-default .navbar-toggle{
+		border:none;
+	}
+	.navbar-default .navbar-toggle:focus,
+	.navbar-default .navbar-toggle:hover{
+		background-color:transparent;
+	}
+	.header .navbar-default .navbar-collapse{
+		border:none;
+		box-shadow:none;
+	}
+	.header .ipad{
+		margin:35px 0 0;
+	}
+	.header .inspire{
+		text-align:center;
+	}
+	.header .ipad .img{
+		margin:0 auto;
+	}
+	
+	.features-section{
+		padding:50px 0;
+	}
+	.features-section .feature-info h3{
+		margin-bottom:50px;
+	}
+	.features-section .features-thumbnail{
+		margin-bottom:30px;
+	}
+	.features-section .features-thumbnail .thumbnail-info h3{
+		margin-bottom:30px
+	}
+	
+	.footer{
+		padding:50px 0;
+	}
+	.footer .contact-form{
+		margin-bottom:40px;
+	}
+	.footer .form-group{
+		margin-bottom:20px;
+	}
+	.footer .contact-form .submit{
+		width:auto;
+		margin-bottom:20px;
+	}
+	.footer .social-list{
+		margin-bottom:20px;
+	}
+	.footer .footer-list{
+		text-align:center;
+	}
+}
